@@ -1,0 +1,181 @@
+Original response:
+```json
+{
+  "document_id": "EX-10.3 4 tsla-ex103_198.htm",
+  "extraction_timestamp": "2023-10-27T10:00:00Z",
+  "fields": [
+    {
+      "field_name": "Document Type",
+      "value": "Amended and Restated Factory Lease",
+      "citation": "Page 1",
+      "confidence": "High"
+    },
+    {
+      "field_name": "Parties Involved",
+      "value": "Tesla, Inc. and Panasonic Energy of North America, a division of Panasonic Corporation of North America",
+      "citation": "Page 1",
+      "confidence": "High"
+    },
+    {
+      "field_name": "Effective Date",
+      "value": "2017-01-01",
+      "citation": "Page 1",
+      "confidence": "High",
+      "notes": "Referred to as the 'Amendment Effective Date'"
+    },
+    {
+      "field_name": "Termination Date / Duration",
+      "value": "Effective date of termination or expiration of the General Terms and each Contract entered into by the Parties thereunder",
+      "citation": "Page 11, Section 11.1",
+      "confidence": "Medium",
+      "notes": "The exact termination date is not specified and is tied to other agreements."
+    },
+    {
+      "field_name": "Governing Law / Jurisdiction",
+      "value": "California for contract matters; Nevada for leasehold matters. US federal laws generally applicable.",
+      "citation": "Page 12, Section 12.1",
+      "confidence": "High"
+    },
+    {
+      "field_name": "Payment Terms / Compensation",
+      "value": "Not Found",
+      "citation": "Not Found",
+      "confidence": "Low",
+      "notes": "Rent and other payment terms are not detailed in this excerpt, likely referencing incorporated General Terms."
+    },
+    {
+      "field_name": "Key Obligations",
+      "value": "Tesla leases the Premises to Tenant for the Purpose (manufacture, supply, and support of lithium-ion battery cells). Tenant must use Premises solely for Purpose, comply with Laws and Tesla Policies, and maintain Premises. Tesla is responsible for Factory structure, exterior portions, Common Areas, and certain utilities. Tenant is responsible for Tenant Improvements and Tenant Utilities.",
+      "citation": "Page 3, Section 1.1; Page 4, Section 1.2; Page 4, Section 1.3; Page 4, Section 1.4; Page 5, Section 1.4; Page 9, Section 9.3",
+      "confidence": "High"
+    },
+    {
+      "field_name": "Confidentiality Terms",
+      "value": "Tenant Personnel must agree in writing to maintain confidentiality of Tesla's Confidential Information under terms no less protective than the NDA. The NDA is incorporated by reference and remains in force during the Lease Term and thereafter.",
+      "citation": "Page 5, Section 1.7; Page 14, Section 13.5",
+      "confidence": "High"
+    },
+    {
+      "field_name": "Liability Limitations",
+      "value": "General limitations of liability as per Section 12.1 of the General Terms. Specific direct damages include costs related to environmental conditions caused by the other party, termination costs by Tesla for Tenant's Lease Default, and costs for soliciting new tenants. Excludes Tesla's liability for Tenant's actions, except for gross negligence, willful misconduct, or failure to maintain Tesla-maintained Tenant Utilities.",
+      "citation": "Page 10, Section 10.1",
+      "confidence": "High"
+    },
+    {
+      "field_name": "Dispute Resolution Method",
+      "value": "Amicable settlement exploration, with reference to Arbitration as per Section 15.3 of the General Terms.",
+      "citation": "Page 12, Section 12.2",
+      "confidence": "High"
+    },
+    {
+      "field_name": "Amendment Provisions",
+      "value": "No subsequent terms, conditions, understandings, or agreements purporting to modify the terms of this Lease will be binding unless in writing and signed by a Director-level or higher for Tesla and an authorized employee of Tenant.",
+      "citation": "Page 14, Section 13.9",
+      "confidence": "High"
+    },
+    {
+      "field_name": "Notice Requirements",
+      "value": "Incorporates Section 16.1 of the General Terms. Copies of all notices to Tenant shall also be sent to Panasonic Corporation of North America.",
+      "citation": "Page 14, Section 13.13",
+      "confidence": "High"
+    },
+    {
+      "field_name": "Special Conditions or Clauses",
+      "value": "Supersedes the 2015 Lease in entirety as of the Amendment Effective Date, but claims under the 2015 Lease continue to be governed by it. Mutual indemnification obligations. Specific responsibilities for Factory Utilities and Tenant Utilities. Strict compliance with Environmental Requirements. Provisions for Casualty and Condemnation events. Holding over provisions.",
+      "citation": "Page 1, Section 1; Page 7, Section 5.1; Page 8, Section 5.2; Page 9, Section 9; Page 10, Section 10.1; Page 11, Section 11.4; Page 11, Section 11.5",
+      "confidence": "High"
+    }
+  ]
+}
+```
+
+Cleaned response:
+```json
+{
+  "document_id": "EX-10.3 4 tsla-ex103_198.htm",
+  "extraction_timestamp": "2023-10-27T10:00:00Z",
+  "fields": [
+    {
+      "field_name": "Document Type",
+      "value": "Amended and Restated Factory Lease",
+      "citation": "Page 1",
+      "confidence": "High"
+    },
+    {
+      "field_name": "Parties Involved",
+      "value": "Tesla, Inc. and Panasonic Energy of North America, a division of Panasonic Corporation of North America",
+      "citation": "Page 1",
+      "confidence": "High"
+    },
+    {
+      "field_name": "Effective Date",
+      "value": "2017-01-01",
+      "citation": "Page 1",
+      "confidence": "High",
+      "notes": "Referred to as the 'Amendment Effective Date'"
+    },
+    {
+      "field_name": "Termination Date / Duration",
+      "value": "Effective date of termination or expiration of the General Terms and each Contract entered into by the Parties thereunder",
+      "citation": "Page 11, Section 11.1",
+      "confidence": "Medium",
+      "notes": "The exact termination date is not specified and is tied to other agreements."
+    },
+    {
+      "field_name": "Governing Law / Jurisdiction",
+      "value": "California for contract matters; Nevada for leasehold matters. US federal laws generally applicable.",
+      "citation": "Page 12, Section 12.1",
+      "confidence": "High"
+    },
+    {
+      "field_name": "Payment Terms / Compensation",
+      "value": "Not Found",
+      "citation": "Not Found",
+      "confidence": "Low",
+      "notes": "Rent and other payment terms are not detailed in this excerpt, likely referencing incorporated General Terms."
+    },
+    {
+      "field_name": "Key Obligations",
+      "value": "Tesla leases the Premises to Tenant for the Purpose (manufacture, supply, and support of lithium-ion battery cells). Tenant must use Premises solely for Purpose, comply with Laws and Tesla Policies, and maintain Premises. Tesla is responsible for Factory structure, exterior portions, Common Areas, and certain utilities. Tenant is responsible for Tenant Improvements and Tenant Utilities.",
+      "citation": "Page 3, Section 1.1; Page 4, Section 1.2; Page 4, Section 1.3; Page 4, Section 1.4; Page 5, Section 1.4; Page 9, Section 9.3",
+      "confidence": "High"
+    },
+    {
+      "field_name": "Confidentiality Terms",
+      "value": "Tenant Personnel must agree in writing to maintain confidentiality of Tesla's Confidential Information under terms no less protective than the NDA. The NDA is incorporated by reference and remains in force during the Lease Term and thereafter.",
+      "citation": "Page 5, Section 1.7; Page 14, Section 13.5",
+      "confidence": "High"
+    },
+    {
+      "field_name": "Liability Limitations",
+      "value": "General limitations of liability as per Section 12.1 of the General Terms. Specific direct damages include costs related to environmental conditions caused by the other party, termination costs by Tesla for Tenant's Lease Default, and costs for soliciting new tenants. Excludes Tesla's liability for Tenant's actions, except for gross negligence, willful misconduct, or failure to maintain Tesla-maintained Tenant Utilities.",
+      "citation": "Page 10, Section 10.1",
+      "confidence": "High"
+    },
+    {
+      "field_name": "Dispute Resolution Method",
+      "value": "Amicable settlement exploration, with reference to Arbitration as per Section 15.3 of the General Terms.",
+      "citation": "Page 12, Section 12.2",
+      "confidence": "High"
+    },
+    {
+      "field_name": "Amendment Provisions",
+      "value": "No subsequent terms, conditions, understandings, or agreements purporting to modify the terms of this Lease will be binding unless in writing and signed by a Director-level or higher for Tesla and an authorized employee of Tenant.",
+      "citation": "Page 14, Section 13.9",
+      "confidence": "High"
+    },
+    {
+      "field_name": "Notice Requirements",
+      "value": "Incorporates Section 16.1 of the General Terms. Copies of all notices to Tenant shall also be sent to Panasonic Corporation of North America.",
+      "citation": "Page 14, Section 13.13",
+      "confidence": "High"
+    },
+    {
+      "field_name": "Special Conditions or Clauses",
+      "value": "Supersedes the 2015 Lease in entirety as of the Amendment Effective Date, but claims under the 2015 Lease continue to be governed by it. Mutual indemnification obligations. Specific responsibilities for Factory Utilities and Tenant Utilities. Strict compliance with Environmental Requirements. Provisions for Casualty and Condemnation events. Holding over provisions.",
+      "citation": "Page 1, Section 1; Page 7, Section 5.1; Page 8, Section 5.2; Page 9, Section 9; Page 10, Section 10.1; Page 11, Section 11.4; Page 11, Section 11.5",
+      "confidence": "High"
+    }
+  ]
+}
+```

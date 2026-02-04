@@ -1,0 +1,191 @@
+Original response:
+```json
+{
+  "document_id": "Tesla, Inc. Proxy Statement for 2025 Annual Meeting of Shareholders",
+  "extraction_timestamp": "2024-06-10T12:00:00Z",
+  "fields": [
+    {
+      "field_name": "Document Type",
+      "value": "Proxy Statement",
+      "citation": "Schedule 14A, Proxy Statement Pursuant to Section 14(a)",
+      "confidence": "High"
+    },
+    {
+      "field_name": "Parties Involved",
+      "value": "Tesla, Inc., Elon Musk, Robyn Denholm, Kathleen Wilson-Thompson, Joe Gebbia, Jack Hartung, James Murdoch, Kimbal Musk, JB Straubel, Ira Ehrenpreis, Vaibhav Taneja, Xiaotong (Tom) Zhu, Andrew Baglino, Stephen Hawk, Tulipshare Capital LLC, National Center for Public Policy Research, Comptroller of the State of New York, Comptroller of the City of New York, James McRitchie, Treasurer for the State of Illinois, AFL-CIO Reserve Fund, Jay Butera, Newground Social Investment, Eric Johnson, Emily Johnson, Bryce Mathern, Chris Mueller, PricewaterhouseCoopers LLP",
+      "citation": "Throughout document",
+      "confidence": "High",
+      "notes": "Includes Registrant, Board members, Executive Officers, Shareholder Proponents, and Auditors."
+    },
+    {
+      "field_name": "Effective Date",
+      "value": "Not Found",
+      "citation": "The document discusses a meeting on November 6, 2025, and various actions taken or proposed in 2024-2025.",
+      "confidence": "Low",
+      "notes": "The document is a proxy statement for a future meeting (2025 Annual Meeting). Specific effective dates for various proposals are mentioned as contingent on shareholder approval or other events in 2025."
+    },
+    {
+      "field_name": "Termination Date / Duration",
+      "value": "Not Found",
+      "citation": "The document describes the 2025 CEO Performance Award with a 10-year performance period.",
+      "confidence": "Low",
+      "notes": "The document itself does not have a termination date, but it outlines the duration of specific awards and plans discussed."
+    },
+    {
+      "field_name": "Governing Law / Jurisdiction",
+      "value": "Texas, Delaware",
+      "citation": "Throughout document, e.g., 'State of Texas', 'Delaware law', 'Delaware Chancery Court'",
+      "confidence": "High",
+      "notes": "Texas is noted as the current state of incorporation. Delaware law is frequently referenced in the context of litigation regarding prior compensation awards."
+    },
+    {
+      "field_name": "Payment Terms / Compensation",
+      "value": "Details on 2024 Executive Compensation, 2018 CEO Performance Award, 2012 CEO Performance Award, 2025 CEO Interim Award, 2025 CEO Performance Award, Director compensation. Key components include stock options and restricted stock. Elon Musk's 2024 compensation was $0.  The 2025 CEO Performance Award involves up to 423,743,904 shares of restricted stock based on performance milestones.",
+      "citation": "Throughout document, particularly pages 19-88, 134-160.",
+      "confidence": "High",
+      "notes": "Extensive details on compensation structures and awards, particularly for Elon Musk."
+    },
+    {
+      "field_name": "Key Obligations",
+      "value": "Tesla's obligations include: seeking shareholder approval for certain plans and awards; adhering to corporate governance principles; potentially adjusting compensation based on shareholder feedback and legal rulings; providing disclosures regarding financial performance and executive compensation. Key obligations for Elon Musk under the 2025 CEO Performance Award include achieving market capitalization and operational milestones.",
+      "citation": "Throughout document.",
+      "confidence": "High"
+    },
+    {
+      "field_name": "Confidentiality Terms",
+      "value": "Not Found",
+      "citation": "No specific confidentiality clauses were explicitly identified in the provided text.",
+      "confidence": "Low"
+    },
+    {
+      "field_name": "Liability Limitations",
+      "value": "The document mentions the Delaware Chancery Court's rescission of the 2018 CEO Performance Award, indicating potential liability or challenges related to past compensation decisions. The proposed bylaw changes related to derivative suits aim to limit accountability by setting higher ownership thresholds for filing claims.",
+      "citation": "Pages 25-27 (Tornetta v. Musk Decision), Pages 100-104 (Proposal Ten).",
+      "confidence": "Medium",
+      "notes": "While not explicit liability limitations in a contractual sense, the discussions around litigation and bylaw changes related to derivative suits touch upon limiting accountability and potential legal exposure."
+    },
+    {
+      "field_name": "Dispute Resolution Method",
+      "value": "Litigation (specifically regarding the 2018 CEO Performance Award and the Tornetta v. Musk case), Delaware Supreme Court appeal.",
+      "citation": "Pages 25-27, 144-145.",
+      "confidence": "High",
+      "notes": "The primary dispute resolution method discussed pertains to ongoing legal challenges concerning executive compensation."
+    },
+    {
+      "field_name": "Amendment Provisions",
+      "value": "Provisions for amending certificate of formation and bylaws are discussed, with a proposal (Proposal Six) to eliminate supermajority voting requirements to allow simple majority vote for amendments. The A&R 2019 Equity Incentive Plan can be amended by the Board, subject to shareholder approval if required by Nasdaq rules or applicable law.",
+      "citation": "Pages 91-93 (Proposal Six), Pages 41-42 (A&R 2019 Equity Incentive Plan).",
+      "confidence": "High"
+    },
+    {
+      "field_name": "Notice Requirements",
+      "value": "Not Found",
+      "citation": "No specific, general notice requirements for contract amendments or operational changes were identified.",
+      "confidence": "Low",
+      "notes": "While notice for shareholder meetings and proposal submissions are detailed, specific contractual notice requirements for amendments or other actions are not explicitly stated."
+    },
+    {
+      "field_name": "Any Special Conditions or Clauses",
+      "value": "2025 CEO Performance Award includes 'no double dip' clause to prevent windfall, clawback provisions, CEO Succession Framework requirement for certain tranches, 'Covered Event' exception for product goals.  Texas law considerations for director/officer transactions are detailed.  Voting Agreement for 2025 CEO Performance Award restricts voting of unearned shares.",
+      "citation": "Pages 58-88 (Proposal Four), Pages 35-36 (Texas Law Considerations), Page 59 (Voting Agreement).",
+      "confidence": "High"
+    }
+  ]
+}
+```
+
+Cleaned response:
+```json
+{
+  "document_id": "Tesla, Inc. Proxy Statement for 2025 Annual Meeting of Shareholders",
+  "extraction_timestamp": "2024-06-10T12:00:00Z",
+  "fields": [
+    {
+      "field_name": "Document Type",
+      "value": "Proxy Statement",
+      "citation": "Schedule 14A, Proxy Statement Pursuant to Section 14(a)",
+      "confidence": "High"
+    },
+    {
+      "field_name": "Parties Involved",
+      "value": "Tesla, Inc., Elon Musk, Robyn Denholm, Kathleen Wilson-Thompson, Joe Gebbia, Jack Hartung, James Murdoch, Kimbal Musk, JB Straubel, Ira Ehrenpreis, Vaibhav Taneja, Xiaotong (Tom) Zhu, Andrew Baglino, Stephen Hawk, Tulipshare Capital LLC, National Center for Public Policy Research, Comptroller of the State of New York, Comptroller of the City of New York, James McRitchie, Treasurer for the State of Illinois, AFL-CIO Reserve Fund, Jay Butera, Newground Social Investment, Eric Johnson, Emily Johnson, Bryce Mathern, Chris Mueller, PricewaterhouseCoopers LLP",
+      "citation": "Throughout document",
+      "confidence": "High",
+      "notes": "Includes Registrant, Board members, Executive Officers, Shareholder Proponents, and Auditors."
+    },
+    {
+      "field_name": "Effective Date",
+      "value": "Not Found",
+      "citation": "The document discusses a meeting on November 6, 2025, and various actions taken or proposed in 2024-2025.",
+      "confidence": "Low",
+      "notes": "The document is a proxy statement for a future meeting (2025 Annual Meeting). Specific effective dates for various proposals are mentioned as contingent on shareholder approval or other events in 2025."
+    },
+    {
+      "field_name": "Termination Date / Duration",
+      "value": "Not Found",
+      "citation": "The document describes the 2025 CEO Performance Award with a 10-year performance period.",
+      "confidence": "Low",
+      "notes": "The document itself does not have a termination date, but it outlines the duration of specific awards and plans discussed."
+    },
+    {
+      "field_name": "Governing Law / Jurisdiction",
+      "value": "Texas, Delaware",
+      "citation": "Throughout document, e.g., 'State of Texas', 'Delaware law', 'Delaware Chancery Court'",
+      "confidence": "High",
+      "notes": "Texas is noted as the current state of incorporation. Delaware law is frequently referenced in the context of litigation regarding prior compensation awards."
+    },
+    {
+      "field_name": "Payment Terms / Compensation",
+      "value": "Details on 2024 Executive Compensation, 2018 CEO Performance Award, 2012 CEO Performance Award, 2025 CEO Interim Award, 2025 CEO Performance Award, Director compensation. Key components include stock options and restricted stock. Elon Musk's 2024 compensation was $0.  The 2025 CEO Performance Award involves up to 423,743,904 shares of restricted stock based on performance milestones.",
+      "citation": "Throughout document, particularly pages 19-88, 134-160.",
+      "confidence": "High",
+      "notes": "Extensive details on compensation structures and awards, particularly for Elon Musk."
+    },
+    {
+      "field_name": "Key Obligations",
+      "value": "Tesla's obligations include: seeking shareholder approval for certain plans and awards; adhering to corporate governance principles; potentially adjusting compensation based on shareholder feedback and legal rulings; providing disclosures regarding financial performance and executive compensation. Key obligations for Elon Musk under the 2025 CEO Performance Award include achieving market capitalization and operational milestones.",
+      "citation": "Throughout document.",
+      "confidence": "High"
+    },
+    {
+      "field_name": "Confidentiality Terms",
+      "value": "Not Found",
+      "citation": "No specific confidentiality clauses were explicitly identified in the provided text.",
+      "confidence": "Low"
+    },
+    {
+      "field_name": "Liability Limitations",
+      "value": "The document mentions the Delaware Chancery Court's rescission of the 2018 CEO Performance Award, indicating potential liability or challenges related to past compensation decisions. The proposed bylaw changes related to derivative suits aim to limit accountability by setting higher ownership thresholds for filing claims.",
+      "citation": "Pages 25-27 (Tornetta v. Musk Decision), Pages 100-104 (Proposal Ten).",
+      "confidence": "Medium",
+      "notes": "While not explicit liability limitations in a contractual sense, the discussions around litigation and bylaw changes related to derivative suits touch upon limiting accountability and potential legal exposure."
+    },
+    {
+      "field_name": "Dispute Resolution Method",
+      "value": "Litigation (specifically regarding the 2018 CEO Performance Award and the Tornetta v. Musk case), Delaware Supreme Court appeal.",
+      "citation": "Pages 25-27, 144-145.",
+      "confidence": "High",
+      "notes": "The primary dispute resolution method discussed pertains to ongoing legal challenges concerning executive compensation."
+    },
+    {
+      "field_name": "Amendment Provisions",
+      "value": "Provisions for amending certificate of formation and bylaws are discussed, with a proposal (Proposal Six) to eliminate supermajority voting requirements to allow simple majority vote for amendments. The A&R 2019 Equity Incentive Plan can be amended by the Board, subject to shareholder approval if required by Nasdaq rules or applicable law.",
+      "citation": "Pages 91-93 (Proposal Six), Pages 41-42 (A&R 2019 Equity Incentive Plan).",
+      "confidence": "High"
+    },
+    {
+      "field_name": "Notice Requirements",
+      "value": "Not Found",
+      "citation": "No specific, general notice requirements for contract amendments or operational changes were identified.",
+      "confidence": "Low",
+      "notes": "While notice for shareholder meetings and proposal submissions are detailed, specific contractual notice requirements for amendments or other actions are not explicitly stated."
+    },
+    {
+      "field_name": "Any Special Conditions or Clauses",
+      "value": "2025 CEO Performance Award includes 'no double dip' clause to prevent windfall, clawback provisions, CEO Succession Framework requirement for certain tranches, 'Covered Event' exception for product goals.  Texas law considerations for director/officer transactions are detailed.  Voting Agreement for 2025 CEO Performance Award restricts voting of unearned shares.",
+      "citation": "Pages 58-88 (Proposal Four), Pages 35-36 (Texas Law Considerations), Page 59 (Voting Agreement).",
+      "confidence": "High"
+    }
+  ]
+}
+```

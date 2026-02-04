@@ -1,0 +1,201 @@
+Original response:
+```json
+{
+  "document_id": "EX-10.2",
+  "extraction_timestamp": "2024-03-19T11:55:01.123Z",
+  "fields": [
+    {
+      "field_name": "Document Type",
+      "value": "General Terms and Conditions",
+      "citation": "Page 1 of 26",
+      "confidence": "High",
+      "notes": "Referred to as 'General Terms' and 'General Terms and Conditions'."
+    },
+    {
+      "field_name": "Parties Involved",
+      "value": "Tesla Motors, Inc. (\"Tesla\") and Panasonic Corporation (\"Seller\")",
+      "citation": "Page 1 of 26",
+      "confidence": "High",
+      "notes": "Also refers to 'Authorized Purchasers' as entities authorized by Tesla to purchase Goods."
+    },
+    {
+      "field_name": "Effective Date",
+      "value": "2014-10-01",
+      "citation": "Page 1 of 26",
+      "confidence": "High",
+      "notes": "Explicitly stated as 'effective as of October 1, 2014'."
+    },
+    {
+      "field_name": "Termination Date / Duration",
+      "value": "Ten (10) years after Seller achieves Start of Production at the Factory. Renewal discussions begin five (5) years after Start of Production.",
+      "citation": "Page 16 of 26",
+      "confidence": "High",
+      "notes": "Defined as the 'Term'. 'Start of Production' is defined as the first day of the month following the month in which Seller delivers battery cells manufactured at the Factory."
+    },
+    {
+      "field_name": "Governing Law / Jurisdiction",
+      "value": "Substantive Laws of California and the United States.",
+      "citation": "Page 18 of 26",
+      "confidence": "High",
+      "notes": "States 'without regard to any provisions of its choice of law rules that would result in a different outcome'."
+    },
+    {
+      "field_name": "Payment Terms / Compensation",
+      "value": "Tesla will pay Seller's charges [***] days after receipt of each invoice. Tesla may withhold disputed charges. Pricing and methodology set forth in a Pricing Agreement.",
+      "citation": "Page 4 of 26",
+      "confidence": "Medium",
+      "notes": "The exact number of days is redacted ([***]). Specific pricing is deferred to a separate Pricing Agreement."
+    },
+    {
+      "field_name": "Key Obligations",
+      "value": "Seller to develop, supply, and support products for Tesla. Seller to lease space within Tesla's manufacturing facility. Tesla to provide production forecasts and plans. Seller to accept Purchase Orders. Parties to establish a production plan. Seller to comply with quality plans and specifications. Tesla to provide Tesla Responsibilities. Seller to manage Seller Personnel. Seller to indemnify Tesla for certain claims. Tesla to indemnify Seller for certain claims. Parties to maintain confidentiality. Seller to comply with Laws and Tesla Policies.",
+      "citation": "Pages 1-24",
+      "confidence": "High",
+      "notes": "Summarized key obligations across various sections."
+    },
+    {
+      "field_name": "Confidentiality Terms",
+      "value": "Governed by a mutual non-disclosure agreement (NDA) effective as of the Effective Date or then-in-effect NDA, incorporated by reference. Terms remain in force throughout the Term and thereafter during the Confidentiality Period.",
+      "citation": "Page 10 of 26",
+      "confidence": "High",
+      "notes": "References a separate NDA document."
+    },
+    {
+      "field_name": "Liability Limitations",
+      "value": "Tesla's liability to Seller and Seller's liability to Tesla are capped, with specific limits for different types of claims and in rolling periods. Exclusions apply for intentional torts, willful misconduct, gross negligence, and specific types of claims. Neither party is liable for anticipated profits, loss of revenue, goodwill, indirect, consequential, punitive, or exemplary damages.",
+      "citation": "Pages 14-15 of 26",
+      "confidence": "High",
+      "notes": "Detailed limitations and exclusions are specified in Section 12.1. Some values are redacted ([***])."
+    },
+    {
+      "field_name": "Dispute Resolution Method",
+      "value": "Informal settlement through negotiation, then exclusively by final and binding arbitration conducted in accordance with the Commercial Arbitration Rules of JAMS in San Francisco, California.",
+      "citation": "Page 18 of 26",
+      "confidence": "High",
+      "notes": "Arbitration award can be entered in any court of competent jurisdiction. Parties consent to jurisdiction for enforcement."
+    },
+    {
+      "field_name": "Amendment Provisions",
+      "value": "No subsequent terms, conditions, understandings, or agreements purporting to modify the terms will be binding unless in writing and signed by Tesla and Seller, except as authorized in Section 2.2.",
+      "citation": "Page 20 of 26",
+      "confidence": "High",
+      "notes": "Modification requires a written agreement signed by both parties."
+    },
+    {
+      "field_name": "Notice Requirements",
+      "value": "Formal notices, requests, demands, approvals, and communications must be in writing and served in person or by registered/certified mail with proof of delivery. Electronic mail may be used for routine approvals and non-legal notices if mutually agreed.",
+      "citation": "Page 18 of 26",
+      "confidence": "High",
+      "notes": "Specific addresses for notices are provided."
+    },
+    {
+      "field_name": "Special Conditions or Clauses",
+      "value": "Confidential Treatment Requested by Tesla Motors, Inc. (Cover Page). \"TIME IS OF THE ESSENCE AS TO DELIVERY OF ALL GOODS\" (Section 3.3). Covenant Not to Sue for Intellectual Property Infringement (Section 10.1). Factory Lease negotiation and terms (Section 11.1).",
+      "citation": "Cover Page, Page 3 of 26, Page 10 of 26, Page 12 of 26",
+      "confidence": "High",
+      "notes": "Includes specific clauses related to confidentiality, delivery importance, IP, and facility arrangements."
+    }
+  ]
+}
+```
+
+Cleaned response:
+```json
+{
+  "document_id": "EX-10.2",
+  "extraction_timestamp": "2024-03-19T11:55:01.123Z",
+  "fields": [
+    {
+      "field_name": "Document Type",
+      "value": "General Terms and Conditions",
+      "citation": "Page 1 of 26",
+      "confidence": "High",
+      "notes": "Referred to as 'General Terms' and 'General Terms and Conditions'."
+    },
+    {
+      "field_name": "Parties Involved",
+      "value": "Tesla Motors, Inc. (\"Tesla\") and Panasonic Corporation (\"Seller\")",
+      "citation": "Page 1 of 26",
+      "confidence": "High",
+      "notes": "Also refers to 'Authorized Purchasers' as entities authorized by Tesla to purchase Goods."
+    },
+    {
+      "field_name": "Effective Date",
+      "value": "2014-10-01",
+      "citation": "Page 1 of 26",
+      "confidence": "High",
+      "notes": "Explicitly stated as 'effective as of October 1, 2014'."
+    },
+    {
+      "field_name": "Termination Date / Duration",
+      "value": "Ten (10) years after Seller achieves Start of Production at the Factory. Renewal discussions begin five (5) years after Start of Production.",
+      "citation": "Page 16 of 26",
+      "confidence": "High",
+      "notes": "Defined as the 'Term'. 'Start of Production' is defined as the first day of the month following the month in which Seller delivers battery cells manufactured at the Factory."
+    },
+    {
+      "field_name": "Governing Law / Jurisdiction",
+      "value": "Substantive Laws of California and the United States.",
+      "citation": "Page 18 of 26",
+      "confidence": "High",
+      "notes": "States 'without regard to any provisions of its choice of law rules that would result in a different outcome'."
+    },
+    {
+      "field_name": "Payment Terms / Compensation",
+      "value": "Tesla will pay Seller's charges [***] days after receipt of each invoice. Tesla may withhold disputed charges. Pricing and methodology set forth in a Pricing Agreement.",
+      "citation": "Page 4 of 26",
+      "confidence": "Medium",
+      "notes": "The exact number of days is redacted ([***]). Specific pricing is deferred to a separate Pricing Agreement."
+    },
+    {
+      "field_name": "Key Obligations",
+      "value": "Seller to develop, supply, and support products for Tesla. Seller to lease space within Tesla's manufacturing facility. Tesla to provide production forecasts and plans. Seller to accept Purchase Orders. Parties to establish a production plan. Seller to comply with quality plans and specifications. Tesla to provide Tesla Responsibilities. Seller to manage Seller Personnel. Seller to indemnify Tesla for certain claims. Tesla to indemnify Seller for certain claims. Parties to maintain confidentiality. Seller to comply with Laws and Tesla Policies.",
+      "citation": "Pages 1-24",
+      "confidence": "High",
+      "notes": "Summarized key obligations across various sections."
+    },
+    {
+      "field_name": "Confidentiality Terms",
+      "value": "Governed by a mutual non-disclosure agreement (NDA) effective as of the Effective Date or then-in-effect NDA, incorporated by reference. Terms remain in force throughout the Term and thereafter during the Confidentiality Period.",
+      "citation": "Page 10 of 26",
+      "confidence": "High",
+      "notes": "References a separate NDA document."
+    },
+    {
+      "field_name": "Liability Limitations",
+      "value": "Tesla's liability to Seller and Seller's liability to Tesla are capped, with specific limits for different types of claims and in rolling periods. Exclusions apply for intentional torts, willful misconduct, gross negligence, and specific types of claims. Neither party is liable for anticipated profits, loss of revenue, goodwill, indirect, consequential, punitive, or exemplary damages.",
+      "citation": "Pages 14-15 of 26",
+      "confidence": "High",
+      "notes": "Detailed limitations and exclusions are specified in Section 12.1. Some values are redacted ([***])."
+    },
+    {
+      "field_name": "Dispute Resolution Method",
+      "value": "Informal settlement through negotiation, then exclusively by final and binding arbitration conducted in accordance with the Commercial Arbitration Rules of JAMS in San Francisco, California.",
+      "citation": "Page 18 of 26",
+      "confidence": "High",
+      "notes": "Arbitration award can be entered in any court of competent jurisdiction. Parties consent to jurisdiction for enforcement."
+    },
+    {
+      "field_name": "Amendment Provisions",
+      "value": "No subsequent terms, conditions, understandings, or agreements purporting to modify the terms will be binding unless in writing and signed by Tesla and Seller, except as authorized in Section 2.2.",
+      "citation": "Page 20 of 26",
+      "confidence": "High",
+      "notes": "Modification requires a written agreement signed by both parties."
+    },
+    {
+      "field_name": "Notice Requirements",
+      "value": "Formal notices, requests, demands, approvals, and communications must be in writing and served in person or by registered/certified mail with proof of delivery. Electronic mail may be used for routine approvals and non-legal notices if mutually agreed.",
+      "citation": "Page 18 of 26",
+      "confidence": "High",
+      "notes": "Specific addresses for notices are provided."
+    },
+    {
+      "field_name": "Special Conditions or Clauses",
+      "value": "Confidential Treatment Requested by Tesla Motors, Inc. (Cover Page). \"TIME IS OF THE ESSENCE AS TO DELIVERY OF ALL GOODS\" (Section 3.3). Covenant Not to Sue for Intellectual Property Infringement (Section 10.1). Factory Lease negotiation and terms (Section 11.1).",
+      "citation": "Cover Page, Page 3 of 26, Page 10 of 26, Page 12 of 26",
+      "confidence": "High",
+      "notes": "Includes specific clauses related to confidentiality, delivery importance, IP, and facility arrangements."
+    }
+  ]
+}
+```

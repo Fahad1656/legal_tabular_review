@@ -1,0 +1,181 @@
+Original response:
+```json
+{
+  "document_id": "SUPPLY AGREEMENT",
+  "extraction_timestamp": "2023-10-27T10:30:00Z",
+  "fields": [
+    {
+      "field_name": "Document Type",
+      "value": "Supply Agreement",
+      "citation": "Page 1",
+      "confidence": "High"
+    },
+    {
+      "field_name": "Parties Involved",
+      "value": "Tesla Motors, Inc. (\"Tesla\"); Panasonic Industrial Company, Division of Panasonic Corporation of North America (\"PIC\"); and Panasonic Corporation, acting through Energy Company (\"PEC\") (collectively, \"Panasonic\")",
+      "citation": "Page 1",
+      "confidence": "High"
+    },
+    {
+      "field_name": "Effective Date",
+      "value": "2011-10-05",
+      "citation": "Page 1",
+      "confidence": "High"
+    },
+    {
+      "field_name": "Termination Date / Duration",
+      "value": "December 31, 2015, with automatic one-year extensions unless terminated with 60 days' notice.",
+      "citation": "Page 2",
+      "confidence": "High"
+    },
+    {
+      "field_name": "Governing Law / Jurisdiction",
+      "value": "State of New York, excluding its choice of law rules. Jurisdiction in United States Federal District Court for the Southern District of New York or Supreme Court of New York County.",
+      "citation": "Page 13",
+      "confidence": "High"
+    },
+    {
+      "field_name": "Payment Terms / Compensation",
+      "value": "Payment in [***] currency, made [***] from the date of Panasonic's invoice for DAP Point deliveries. Potential future negotiation for Tesla to manage freight and risk. All amounts exclusive of VAT. Tesla to pay applicable excise, sales, use, or similar taxes, with exemptions for resale certificates.",
+      "citation": "Page 5, Page 8",
+      "confidence": "Medium",
+      "notes": "Specific currency and payment timing for the majority of the agreement are redacted ([***])."
+    },
+    {
+      "field_name": "Key Obligations",
+      "value": "Panasonic to supply Li-Ion battery cells ('Items') to Tesla. Tesla to purchase Items and incorporate them into Li-Ion battery packs ('Finished Products'). Tesla to provide monthly forecasts and firm orders. Parties to adhere to specifications, quality requirements, and delivery schedules.",
+      "citation": "Page 1, Page 2, Page 5, Page 6, Page 17",
+      "confidence": "High"
+    },
+    {
+      "field_name": "Confidentiality Terms",
+      "value": "Parties agree to keep terms and conditions confidential. Disclosure required by law or court order is permitted with prior notification to the other party. No press releases or public statements without prior written approval, unless for mutual publicity or to specific authorized parties (parent, subsidiaries, accountants, attorneys, etc.).",
+      "citation": "Page 14",
+      "confidence": "High"
+    },
+    {
+      "field_name": "Liability Limitations",
+      "value": "Except for specific exceptions (indemnification, Tesla's Section 12(d) obligations), neither party is liable for special, indirect, incidental, exemplary, consequential, or punitive damages. Monetary damages capped at the lesser of [***].",
+      "citation": "Page 11",
+      "confidence": "High",
+      "notes": "Specific monetary cap is redacted ([***])."
+    },
+    {
+      "field_name": "Dispute Resolution Method",
+      "value": "Governing law specifies jurisdiction in United States Federal District Court for the Southern District of New York or Supreme Court of New York County. Disagreements on defects can be determined by a mutually agreed third party.",
+      "citation": "Page 13",
+      "confidence": "Medium",
+      "notes": "No explicit arbitration or mediation clause found; dispute resolution is primarily through specified courts."
+    },
+    {
+      "field_name": "Amendment Provisions",
+      "value": "Any amendment must be in writing and executed by authorized representatives of both parties.",
+      "citation": "Page 15",
+      "confidence": "High"
+    },
+    {
+      "field_name": "Notice Requirements",
+      "value": "Notices must be in writing and delivered by first-class mail, certified mail, or express courier to the addresses specified. Nominated representatives are also listed for decisions and approvals.",
+      "citation": "Page 15, Attachment 4",
+      "confidence": "High"
+    },
+    {
+      "field_name": "Any Special Conditions or Clauses",
+      "value": "Includes detailed warranty provisions with exclusions, indemnification clauses for both parties, specific insurance requirements for Tesla, provisions regarding import/export, confidentiality, force majeure, and trademark usage guidelines for Panasonic.",
+      "citation": "Pages 5-17",
+      "confidence": "High"
+    }
+  ]
+}
+```
+
+Cleaned response:
+```json
+{
+  "document_id": "SUPPLY AGREEMENT",
+  "extraction_timestamp": "2023-10-27T10:30:00Z",
+  "fields": [
+    {
+      "field_name": "Document Type",
+      "value": "Supply Agreement",
+      "citation": "Page 1",
+      "confidence": "High"
+    },
+    {
+      "field_name": "Parties Involved",
+      "value": "Tesla Motors, Inc. (\"Tesla\"); Panasonic Industrial Company, Division of Panasonic Corporation of North America (\"PIC\"); and Panasonic Corporation, acting through Energy Company (\"PEC\") (collectively, \"Panasonic\")",
+      "citation": "Page 1",
+      "confidence": "High"
+    },
+    {
+      "field_name": "Effective Date",
+      "value": "2011-10-05",
+      "citation": "Page 1",
+      "confidence": "High"
+    },
+    {
+      "field_name": "Termination Date / Duration",
+      "value": "December 31, 2015, with automatic one-year extensions unless terminated with 60 days' notice.",
+      "citation": "Page 2",
+      "confidence": "High"
+    },
+    {
+      "field_name": "Governing Law / Jurisdiction",
+      "value": "State of New York, excluding its choice of law rules. Jurisdiction in United States Federal District Court for the Southern District of New York or Supreme Court of New York County.",
+      "citation": "Page 13",
+      "confidence": "High"
+    },
+    {
+      "field_name": "Payment Terms / Compensation",
+      "value": "Payment in [***] currency, made [***] from the date of Panasonic's invoice for DAP Point deliveries. Potential future negotiation for Tesla to manage freight and risk. All amounts exclusive of VAT. Tesla to pay applicable excise, sales, use, or similar taxes, with exemptions for resale certificates.",
+      "citation": "Page 5, Page 8",
+      "confidence": "Medium",
+      "notes": "Specific currency and payment timing for the majority of the agreement are redacted ([***])."
+    },
+    {
+      "field_name": "Key Obligations",
+      "value": "Panasonic to supply Li-Ion battery cells ('Items') to Tesla. Tesla to purchase Items and incorporate them into Li-Ion battery packs ('Finished Products'). Tesla to provide monthly forecasts and firm orders. Parties to adhere to specifications, quality requirements, and delivery schedules.",
+      "citation": "Page 1, Page 2, Page 5, Page 6, Page 17",
+      "confidence": "High"
+    },
+    {
+      "field_name": "Confidentiality Terms",
+      "value": "Parties agree to keep terms and conditions confidential. Disclosure required by law or court order is permitted with prior notification to the other party. No press releases or public statements without prior written approval, unless for mutual publicity or to specific authorized parties (parent, subsidiaries, accountants, attorneys, etc.).",
+      "citation": "Page 14",
+      "confidence": "High"
+    },
+    {
+      "field_name": "Liability Limitations",
+      "value": "Except for specific exceptions (indemnification, Tesla's Section 12(d) obligations), neither party is liable for special, indirect, incidental, exemplary, consequential, or punitive damages. Monetary damages capped at the lesser of [***].",
+      "citation": "Page 11",
+      "confidence": "High",
+      "notes": "Specific monetary cap is redacted ([***])."
+    },
+    {
+      "field_name": "Dispute Resolution Method",
+      "value": "Governing law specifies jurisdiction in United States Federal District Court for the Southern District of New York or Supreme Court of New York County. Disagreements on defects can be determined by a mutually agreed third party.",
+      "citation": "Page 13",
+      "confidence": "Medium",
+      "notes": "No explicit arbitration or mediation clause found; dispute resolution is primarily through specified courts."
+    },
+    {
+      "field_name": "Amendment Provisions",
+      "value": "Any amendment must be in writing and executed by authorized representatives of both parties.",
+      "citation": "Page 15",
+      "confidence": "High"
+    },
+    {
+      "field_name": "Notice Requirements",
+      "value": "Notices must be in writing and delivered by first-class mail, certified mail, or express courier to the addresses specified. Nominated representatives are also listed for decisions and approvals.",
+      "citation": "Page 15, Attachment 4",
+      "confidence": "High"
+    },
+    {
+      "field_name": "Any Special Conditions or Clauses",
+      "value": "Includes detailed warranty provisions with exclusions, indemnification clauses for both parties, specific insurance requirements for Tesla, provisions regarding import/export, confidentiality, force majeure, and trademark usage guidelines for Panasonic.",
+      "citation": "Pages 5-17",
+      "confidence": "High"
+    }
+  ]
+}
+```

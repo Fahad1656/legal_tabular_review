@@ -1,2 +1,23 @@
-fastapi
-uvicorn
+fastapi==0.109.0
+uvicorn==0.27.0
+pydantic==2.5.3
+python-multipart==0.0.6
+
+# Google Gemini API
+google-genai==0.3.0
+
+# Data processing
+pandas==2.1.4
+openpyxl==3.1.2
+
+# Python dotenv for environment variables
+python-dotenv==1.0.0
+
+# HTML parsing
+beautifulsoup4==4.12.3
+
+# PDF parsing
+PyPDF2==3.0.1
+
+# PDF generation
+xhtml2pdf==0.2.16

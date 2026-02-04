@@ -1,0 +1,146 @@
+{
+    "document_id": "Amended and Restated Factory Lease",
+    "extraction_timestamp": "2023-11-17T10:00:00Z",
+    "fields": [
+        {
+            "field_name": "Document Type",
+            "value": "Amended and Restated Factory Lease",
+            "citation": "Page 1",
+            "confidence": "High",
+            "notes": "Explicitly stated in the title and first paragraph."
+        },
+        {
+            "field_name": "Parties Involved",
+            "value": "Tesla, Inc. and Panasonic Energy of North America",
+            "citation": "Page 1",
+            "confidence": "High",
+            "notes": "Tesla, Inc. is a Delaware corporation. Panasonic Energy of North America is a division of Panasonic Corporation of North America. The document also references Panasonic Corporation as a party to related agreements."
+        },
+        {
+            "field_name": "Effective Date",
+            "value": "2017-01-01",
+            "citation": "Page 1",
+            "confidence": "High",
+            "notes": "The document states it is 'entered into effective as of January 1, 2017 (the “Amendment Effective Date”)'."
+        },
+        {
+            "field_name": "Termination Date / Duration",
+            "value": "Effective date of termination or expiration of the General Terms and each Contract entered into by the Parties thereunder",
+            "citation": "Page 11, Section 11.1",
+            "confidence": "High",
+            "notes": "The Lease Term is defined as beginning on the Amendment Effective Date and ending on the effective date of termination or expiration of the General Terms and each Contract entered into by the Parties thereunder."
+        },
+        {
+            "field_name": "Governing Law / Jurisdiction",
+            "value": "California (contract matters), Nevada (leasehold matters), United States (generally applicable laws)",
+            "citation": "Page 12, Section 12.1",
+            "confidence": "High",
+            "notes": "The lease specifies California law for contract matters and Nevada law for leasehold matters. It also states that US federal laws generally applicable therein will apply. The UN Convention on Contracts for the International Sale of Goods will not apply."
+        },
+        {
+            "field_name": "Payment Terms / Compensation",
+            "value": "Not explicitly detailed in this excerpt; rent is implied but not quantified. Tenant is responsible for Tenant Utilities and insurance costs. Tesla is responsible for Factory Utilities.",
+            "citation": "Page 4, Section 1.3; Page 5, Section 1.8",
+            "confidence": "Medium",
+            "notes": "The document primarily focuses on the lease of premises and responsibilities for utilities and maintenance. Specific rent payments or compensation structures are not detailed within this particular document. Tenant is responsible for its own utilities and insurance at its own cost."
+        },
+        {
+            "field_name": "Key Obligations",
+            "value": "Tenant: use Premises solely for Purpose, maintain business license and permits, comply with Laws and Tesla Policies, maintain Premises in good condition, pay for Tenant Utilities and insurance. Tesla: lease Premises, maintain Land and Factory, provide Factory Utilities, maintain structural elements and Common Areas, comply with Laws.",
+            "citation": "Pages 3-6, Sections 1.1, 1.2, 1.3, 1.4, 1.8, 2.1, 2.2, 4.2",
+            "confidence": "High",
+            "notes": "Summarized key obligations for both parties. A detailed 'Responsibilities Matrix' is mentioned but not provided in this excerpt."
+        },
+        {
+            "field_name": "Confidentiality Terms",
+            "value": "Tenant Personnel must agree to maintain confidentiality of Tesla's Confidential Information under terms no less protective than the NDA.",
+            "citation": "Page 5, Section 1.7",
+            "confidence": "High",
+            "notes": "References the Non-Disclosure Agreement (NDA) which is incorporated by reference."
+        },
+        {
+            "field_name": "Liability Limitations",
+            "value": "Governed by Section 12.1 of the General Terms, with specific direct damages enumerated including environmental conditions/remediation costs, costs associated with termination for Tenant's Lease Default, and costs of soliciting new tenants.",
+            "citation": "Page 10, Section 10.1",
+            "confidence": "High",
+            "notes": "The section incorporates by reference Section 12.1 of the General Terms and further defines certain items as direct damages."
+        },
+        {
+            "field_name": "Dispute Resolution Method",
+            "value": "Amicable settlement exploration, with arbitration incorporated by reference from Section 15.3 of the General Terms.",
+            "citation": "Page 12, Section 12.2",
+            "confidence": "High",
+            "notes": "The lease first requires parties to explore amicable settlement. Arbitration is incorporated by reference from the General Terms."
+        },
+        {
+            "field_name": "Amendment Provisions",
+            "value": "No subsequent terms, conditions, understandings, or agreements purporting to modify the terms of this Lease will be binding unless in writing and signed by a Director-level or higher for Tesla and an authorized employee of Tenant.",
+            "citation": "Page 14, Section 13.9",
+            "confidence": "High",
+            "notes": "Requires amendments to be in writing and signed by authorized representatives of both parties."
+        },
+        {
+            "field_name": "Notice Requirements",
+            "value": "Section 16.1 of the General Terms is incorporated by reference. Copies of all notices to Tenant shall also be sent to Panasonic Corporation of North America at a specified address.",
+            "citation": "Page 15, Section 13.13",
+            "confidence": "High",
+            "notes": "Incorporates by reference the notice provisions from the General Terms and specifies an additional copy recipient for notices to Tenant."
+        },
+        {
+            "field_name": "Intellectual Property Rights",
+            "value": "Not explicitly detailed in this excerpt, but Tenant is required to obtain written approval from Tesla for Tenant Improvements and must comply with Tesla Policies. Tenant is also required to have Tenant Personnel sign Tesla's Visitor Safety and Non-Disclosure Agreement.",
+            "citation": "Page 3, Section 1.1(b); Page 7, Section 4.2(d)",
+            "confidence": "Medium",
+            "notes": "While not explicitly defining IP ownership or licensing, the controls over Tenant Improvements and the requirement to sign Tesla's NDA suggest that IP considerations are managed through other agreements or policies."
+        },
+        {
+            "field_name": "Warranties and Representations",
+            "value": "Each Party represents and warrants they have the right and ability to enter into and perform obligations under the Lease and will do so in a professional manner. Tenant also represents that obligations are binding on all Tenant entities. Tesla represents obligations are binding on all Tesla entities. Express warranties are exclusive and in lieu of all others.",
+            "citation": "Page 6, Section 4.1; Page 7, Section 4.4",
+            "confidence": "High",
+            "notes": "Includes mutual representations and a disclaimer of all other warranties."
+        },
+        {
+            "field_name": "Indemnification",
+            "value": "Tenant indemnifies Tesla for losses arising from Tenant's negligence, willful misconduct, breach of environmental obligations, challenges to Tesla's title, or broker claims. Tesla indemnifies Tenant for losses arising from Tesla's negligence, willful misconduct, breach of environmental obligations, challenges to Tenant's title, or broker claims.",
+            "citation": "Pages 7-8, Sections 5.1, 5.2",
+            "confidence": "High",
+            "notes": "Bilateral indemnification provisions are included, with specific triggers for each party. Procedures and limitations are governed by the General Terms."
+        },
+        {
+            "field_name": "Force Majeure",
+            "value": "Section 12.2 (Force Majeure) of the General Terms is incorporated by reference and modified for applicability to this Lease.",
+            "citation": "Page 10, Section 10.2",
+            "confidence": "High",
+            "notes": "The specific details of the force majeure clause are defined in the incorporated General Terms."
+        },
+        {
+            "field_name": "Insurance Requirements",
+            "value": "Tesla shall maintain Property Insurance, Commercial General Liability, and Worker's Compensation. Tenant shall maintain Property Insurance, Commercial General Liability, Worker's Compensation, and Automobile Liability, as required by law or reasonably required by Landlord's insurer.",
+            "citation": "Pages 5-6, Sections 1.8(b), 1.8(c)",
+            "confidence": "High",
+            "notes": "Specific types and minimum coverage amounts are detailed for Tesla's insurance, with Tenant's requirements being more flexible but including certain specified types. Policies must meet rating and licensing requirements."
+        },
+        {
+            "field_name": "Audit Rights",
+            "value": "Tesla and its agents have the right to enter the Premises for various reasons including emergencies, law enforcement inspections, EHS, security, audits, environmental compliance evaluation, and maintenance/repairs. Tesla may also audit Tenant's records for a three-year period to verify compliance.",
+            "citation": "Pages 13-14, Section 13.2",
+            "confidence": "High",
+            "notes": "Tesla's rights to enter the Premises and audit records are detailed, subject to reasonable notice and compliance with Tenant's procedures. Tenant's technical/engineering records are protected unless prior written agreement exists."
+        },
+        {
+            "field_name": "Termination for Convenience",
+            "value": "Not explicitly defined as a general termination for convenience clause, but termination is possible upon a Change of Control Event under specific conditions.",
+            "citation": "Page 11, Section 11.3(b)(iv)",
+            "confidence": "Medium",
+            "notes": "The document allows for termination without cause only in the specific circumstance of a Change of Control Event that materially and adversely affects the terminating party's interests, and within a defined timeframe."
+        },
+        {
+            "field_name": "Any Special Conditions or Clauses",
+            "value": "Lease is an amendment and restatement of a prior lease. Certain provisions from 'General Terms' and 'Pricing Agreement' are incorporated by reference. Use of Premises is restricted to the 'Purpose' (lithium-ion battery cells). Specific responsibilities for Factory and Tenant Utilities are delineated. Environmental requirements and Hazardous Materials management are detailed.",
+            "citation": "Pages 1-21",
+            "confidence": "High",
+            "notes": "This lease is an amendment/restatement and heavily relies on incorporated terms from other agreements. Key clauses include detailed utility responsibilities, environmental compliance, and specific definitions for terms like 'Purpose' and 'Hazardous Materials'."
+        }
+    ]
+}

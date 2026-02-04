@@ -1,0 +1,146 @@
+{
+    "document_id": "Tesla-Panasonic General Terms and Conditions",
+    "extraction_timestamp": "2024-05-09T18:53:02.409994Z",
+    "fields": [
+        {
+            "field_name": "Document Type",
+            "value": "General Terms and Conditions",
+            "citation": "Page 1 of 26",
+            "confidence": "High",
+            "notes": "The document is explicitly titled 'General Terms and Conditions'."
+        },
+        {
+            "field_name": "Parties Involved",
+            "value": "Tesla Motors, Inc. (Tesla), Panasonic Corporation (Seller)",
+            "citation": "Page 1 of 26",
+            "confidence": "High",
+            "notes": "Both parties are clearly identified in the introduction."
+        },
+        {
+            "field_name": "Effective Date",
+            "value": "2014-10-01",
+            "citation": "Page 1 of 26",
+            "confidence": "High",
+            "notes": "The document explicitly states 'effective as of October 1, 2014'."
+        },
+        {
+            "field_name": "Termination Date / Duration",
+            "value": "Ten (10) years after Seller achieves Start of Production at the Factory",
+            "citation": "Page 16 of 26 (Section 13.1)",
+            "confidence": "High",
+            "notes": "The term is defined as ten years after the 'Start of Production'."
+        },
+        {
+            "field_name": "Governing Law / Jurisdiction",
+            "value": "Substantive Laws of California and the United States",
+            "citation": "Page 18 of 26 (Section 15.1)",
+            "confidence": "High",
+            "notes": "The governing law is specified as California and the United States, without regard to choice of law rules."
+        },
+        {
+            "field_name": "Payment Terms / Compensation",
+            "value": "Payment due [***] days after receipt of each invoice; Tesla may withhold disputed charges.",
+            "citation": "Page 4 of 26 (Section 4.4)",
+            "confidence": "Medium",
+            "notes": "The exact number of days is redacted as '[***]'. Payment terms are standard for invoices, with provisions for withholding disputed amounts."
+        },
+        {
+            "field_name": "Key Obligations",
+            "value": "Seller to develop, supply, and support products for Tesla Products; Seller to lease space within Tesla's manufacturing facility. Tesla to provide forecasts, production plans, and Tesla Responsibilities. Both parties to act in good faith and comply with laws and policies.",
+            "citation": "Page 1 (PURPOSE), Page 3 (Section 2.4), Page 8 (Section 6.3), Page 12 (Section 11.1)",
+            "confidence": "High",
+            "notes": "Summarized from the 'Purpose' section and other general obligations outlined throughout the document."
+        },
+        {
+            "field_name": "Confidentiality Terms",
+            "value": "Governed by a separate mutual non-disclosure agreement (NDA) incorporated by reference.",
+            "citation": "Page 10 of 26 (Section 8)",
+            "confidence": "High",
+            "notes": "Confidentiality obligations are explicitly delegated to a separate NDA."
+        },
+        {
+            "field_name": "Liability Limitations",
+            "value": "Tesla's liability to Seller is capped based on various investment and contractual amounts. Seller's total liability to Tesla is capped, with a 'Seller's General Cap' defined. Neither party is liable for indirect, consequential, or exemplary damages, except in specific cases (e.g., intentional torts, willful misconduct, gross negligence).",
+            "citation": "Page 14-16 of 26 (Section 12.1)",
+            "confidence": "High",
+            "notes": "Detailed limitations on liability are provided for both parties, with specific caps and exclusions. Redacted information '[***]' affects the precise value of some caps."
+        },
+        {
+            "field_name": "Dispute Resolution Method",
+            "value": "Arbitration conducted in accordance with JAMS Commercial Arbitration Rules in San Francisco, California.",
+            "citation": "Page 18 of 26 (Section 15.3)",
+            "confidence": "High",
+            "notes": "Disputes not resolved through negotiation are settled exclusively by binding arbitration."
+        },
+        {
+            "field_name": "Amendment Provisions",
+            "value": "Modifications must be in writing and signed by both Tesla and Seller, except as authorized in Section 2.2.",
+            "citation": "Page 20 of 26 (Section 16.3)",
+            "confidence": "High",
+            "notes": "Requires written amendments signed by both parties, with a specific exception for modifications to goods."
+        },
+        {
+            "field_name": "Notice Requirements",
+            "value": "Formal notices must be in writing, served in person or by registered/certified mail with proof of delivery. Electronic mail may be used for routine non-legal notices upon mutual agreement.",
+            "citation": "Page 18 of 26 (Section 16.1)",
+            "confidence": "High",
+            "notes": "Specific methods for delivering formal notices are outlined, including addresses for both parties."
+        },
+        {
+            "field_name": "Intellectual Property Rights",
+            "value": "Seller covenants not to sue Tesla for infringement of Seller's IP incorporated in the Goods. Neither party's rights are impaired to develop competitive products. No implied rights transferred.",
+            "citation": "Page 10-11 of 26 (Section 10)",
+            "confidence": "High",
+            "notes": "Covers covenants not to sue, independent development, and limitations on implied IP rights."
+        },
+        {
+            "field_name": "Warranties and Representations",
+            "value": "Seller warrants Goods will be free from defects and comply with Specifications for a specified 'Warranty Period'. Seller also warrants Goods will be new and free from liens. Tesla represents it has the right to enter into the agreement.",
+            "citation": "Page 6-7 of 26 (Section 5.1), Page 7 of 26 (Section 5.2), Page 8 of 26 (Section 6.1)",
+            "confidence": "High",
+            "notes": "Includes product warranties from Seller and general representations from both parties regarding their ability to perform."
+        },
+        {
+            "field_name": "Indemnification",
+            "value": "Seller indemnifies Tesla for IP infringement (except regarding Tesla Products), challenges to Tesla's rights in Factory/Goods, and personal injury/property damage caused by defective Goods. Tesla indemnifies Seller for IP infringement by Tesla Products, challenges to Seller's rights in materials/Goods, and defects/quality issues with Tesla Products.",
+            "citation": "Page 9-10 of 26 (Section 7)",
+            "confidence": "High",
+            "notes": "Defines mutual indemnification obligations based on specific types of claims and causes."
+        },
+        {
+            "field_name": "Force Majeure",
+            "value": "Excuses performance delays or prevention due to events beyond a Party's reasonable control, provided the event is not the fault of the party and cannot be circumvented.",
+            "citation": "Page 16 of 26 (Section 12.2)",
+            "confidence": "High",
+            "notes": "Standard force majeure clause, defining what constitutes such an event and the notification and mitigation requirements."
+        },
+        {
+            "field_name": "Insurance Requirements",
+            "value": "Seller shall obtain and maintain policies for types and amounts of insurance required under applicable Law.",
+            "citation": "Page 16 of 26 (Section 14)",
+            "confidence": "High",
+            "notes": "Seller has a general obligation to maintain insurance as required by law."
+        },
+        {
+            "field_name": "Audit Rights",
+            "value": "Tesla and its representatives have the right to access Seller's leased areas with reasonable prior notice to verify compliance. Seller will maintain records to demonstrate compliance.",
+            "citation": "Page 18-19 of 26 (Section 16.2)",
+            "confidence": "High",
+            "notes": "Tesla can audit Seller's compliance and records, with some limitations on Seller's technical/engineering confidential information."
+        },
+        {
+            "field_name": "Termination for Convenience",
+            "value": "Either party may terminate for convenience (without cause) upon prior written notice if the other party experiences a Change of Control Event, provided it materially and adversely affects the terminating party's interests and termination occurs within [***] after the event.",
+            "citation": "Page 17 of 26 (Section 13.3(e))",
+            "confidence": "Medium",
+            "notes": "Termination for convenience is tied to a 'Change of Control Event' and has specific conditions. The timeframe for termination after the event is redacted as '[***]'."
+        },
+        {
+            "field_name": "Special Conditions or Clauses",
+            "value": "Factory Colocation: Tesla to procure land and construct facility; a Factory Lease will be negotiated. Seller responsible for Seller's Property and operations within the leased space. Debarment clause: Seller must not be debarred from doing business with the U.S. Government. Anti-Bribery Laws compliance.",
+            "citation": "Page 11-13 of 26 (Section 11), Page 8 of 26 (Section 6.4), Page 24 of 26 (Section 16.17(b))",
+            "confidence": "High",
+            "notes": "Includes specific clauses related to the shared manufacturing facility, compliance with U.S. government regulations, and adherence to anti-bribery laws."
+        }
+    ]
+}

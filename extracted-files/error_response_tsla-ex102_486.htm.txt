@@ -1,0 +1,201 @@
+Original response:
+```json
+{
+  "document_id": "Amended and Restated General Terms and Conditions for Gigafactory",
+  "extraction_timestamp": "2023-10-27T10:00:00Z",
+  "fields": [
+    {
+      "field_name": "Document Type",
+      "value": "Amended and Restated General Terms and Conditions",
+      "citation": "Page 1",
+      "confidence": "High",
+      "notes": null
+    },
+    {
+      "field_name": "Parties Involved",
+      "value": "Tesla, Inc.; Tesla Motors Netherlands B.V.; Panasonic Corporation; Panasonic Corporation of North America (by and through its division Panasonic Energy of North America)",
+      "citation": "Page 1",
+      "confidence": "High",
+      "notes": "Tesla, Inc. and Tesla Motors Netherlands B.V. are collectively referred to as 'Tesla'. Panasonic Corporation and Panasonic Corporation of North America are collectively referred to as 'Seller'."
+    },
+    {
+      "field_name": "Effective Date",
+      "value": "2020-01-01",
+      "citation": "Page 1",
+      "confidence": "High",
+      "notes": "Referred to as 'Amendment Effective Date'."
+    },
+    {
+      "field_name": "Termination Date / Duration",
+      "value": "Ten (10) years after Seller achieves the Production Run Rate. Parties will discuss renewal.",
+      "citation": "Page 21, Section 13.1",
+      "confidence": "Medium",
+      "notes": "The exact end date is contingent on Seller achieving a 'Production Run Rate' which is not fully defined in the provided text."
+    },
+    {
+      "field_name": "Governing Law / Jurisdiction",
+      "value": "Substantive Laws of California and the United States.",
+      "citation": "Page 22, Section 15.1",
+      "confidence": "High",
+      "notes": "Excludes choice of law rules that would result in a different outcome. UN Convention on Contracts for the International Sale of Goods does not apply."
+    },
+    {
+      "field_name": "Payment Terms / Compensation",
+      "value": "Tesla will pay Seller's charges [***] after receipt of each invoice. Specific payment terms may be detailed in a Pricing Agreement.  Tesla is responsible for certain Tesla-Supplied Items and Utilities.",
+      "citation": "Page 5, Section 4.3; Page 6, Section 4.4; Page 21, Section 13.4(b)",
+      "confidence": "Medium",
+      "notes": "Details regarding payment terms are redacted with [***]. Discounts may be applicable in certain termination scenarios."
+    },
+    {
+      "field_name": "Key Obligations",
+      "value": "Seller: Develop, supply, and support products for Tesla Products at Tesla's Nevada facility. Deliver Goods per Production Plan and Purchase Orders.  Maintain quality standards.  Comply with laws and Tesla policies. Tesla: Provide forecasts and production plans. Make timely decisions and approvals. Provide Tesla-Supplied Items as applicable.  Pay for Goods and services.",
+      "citation": "Page 1, Purpose; Page 1, Section 1.1; Page 4, Section 2.4; Page 5, Section 4.3; Page 12, Section 6.2; Page 12, Section 6.3",
+      "confidence": "High",
+      "notes": "Summarized from various sections outlining each party's responsibilities."
+    },
+    {
+      "field_name": "Confidentiality Terms",
+      "value": "Governed by a separate Non-Disclosure Agreement (NDA) dated January 1, 2017, which is incorporated by reference and remains in force throughout the Term.",
+      "citation": "Page 16, Section 8",
+      "confidence": "High",
+      "notes": null
+    },
+    {
+      "field_name": "Liability Limitations",
+      "value": "Tesla's liability to Seller is capped (specific amounts redacted). Seller's total liability to Tesla is capped (specific amounts redacted).  Exclusions for intentional torts, unlawful conduct, willful misconduct, gross negligence, and specific losses related to [***].  Neither party is liable for indirect, consequential, punitive damages, etc., except as otherwise specified.",
+      "citation": "Page 19, Section 12.1",
+      "confidence": "High",
+      "notes": "Many specific limitations and exclusions are redacted with [***]."
+    },
+    {
+      "field_name": "Dispute Resolution Method",
+      "value": "Informal negotiation, followed by binding arbitration conducted in accordance with the Commercial Arbitration Rules of JAMS in San Francisco, California.",
+      "citation": "Page 22, Section 15.2; Page 22, Section 15.3",
+      "confidence": "High",
+      "notes": "Parties must first explore amicable settlement. Arbitration award can be entered in any court of competent jurisdiction."
+    },
+    {
+      "field_name": "Amendment Provisions",
+      "value": "This Amended GTC supersedes the 2014 GTC.  Amendments must be in writing and signed by a Vice-President or higher for both parties.",
+      "citation": "Page 1, Introduction; Page 25, Section 16.7",
+      "confidence": "High",
+      "notes": "The document itself is an amendment and restatement of a prior agreement."
+    },
+    {
+      "field_name": "Notice Requirements",
+      "value": "Formal notices must be in writing and served in person or by registered/certified mail with proof of delivery. Addresses are provided. Electronic mail may be used for routine operational approvals and notices.",
+      "citation": "Page 25, Section 16.11",
+      "confidence": "High",
+      "notes": "Failure to give notice may not diminish obligation if the other party has knowledge of the claim and defense is not prejudiced."
+    },
+    {
+      "field_name": "Special Conditions or Clauses",
+      "value": "Incorporates by reference an NDA.  Details on Nevada Incentives are provided in Exhibit 2.  Specific clauses on intellectual property, factory colocation, and sustainability are included. Provisions for Tesla's ability to adjust order volumes.",
+      "citation": "Page 16, Section 8; Page 7, Section 4.8; Page 26, Section 16.16; Page 3, Section 1.5; Page 32, Exhibit 2",
+      "confidence": "High",
+      "notes": null
+    }
+  ]
+}
+```
+
+Cleaned response:
+```json
+{
+  "document_id": "Amended and Restated General Terms and Conditions for Gigafactory",
+  "extraction_timestamp": "2023-10-27T10:00:00Z",
+  "fields": [
+    {
+      "field_name": "Document Type",
+      "value": "Amended and Restated General Terms and Conditions",
+      "citation": "Page 1",
+      "confidence": "High",
+      "notes": null
+    },
+    {
+      "field_name": "Parties Involved",
+      "value": "Tesla, Inc.; Tesla Motors Netherlands B.V.; Panasonic Corporation; Panasonic Corporation of North America (by and through its division Panasonic Energy of North America)",
+      "citation": "Page 1",
+      "confidence": "High",
+      "notes": "Tesla, Inc. and Tesla Motors Netherlands B.V. are collectively referred to as 'Tesla'. Panasonic Corporation and Panasonic Corporation of North America are collectively referred to as 'Seller'."
+    },
+    {
+      "field_name": "Effective Date",
+      "value": "2020-01-01",
+      "citation": "Page 1",
+      "confidence": "High",
+      "notes": "Referred to as 'Amendment Effective Date'."
+    },
+    {
+      "field_name": "Termination Date / Duration",
+      "value": "Ten (10) years after Seller achieves the Production Run Rate. Parties will discuss renewal.",
+      "citation": "Page 21, Section 13.1",
+      "confidence": "Medium",
+      "notes": "The exact end date is contingent on Seller achieving a 'Production Run Rate' which is not fully defined in the provided text."
+    },
+    {
+      "field_name": "Governing Law / Jurisdiction",
+      "value": "Substantive Laws of California and the United States.",
+      "citation": "Page 22, Section 15.1",
+      "confidence": "High",
+      "notes": "Excludes choice of law rules that would result in a different outcome. UN Convention on Contracts for the International Sale of Goods does not apply."
+    },
+    {
+      "field_name": "Payment Terms / Compensation",
+      "value": "Tesla will pay Seller's charges [***] after receipt of each invoice. Specific payment terms may be detailed in a Pricing Agreement.  Tesla is responsible for certain Tesla-Supplied Items and Utilities.",
+      "citation": "Page 5, Section 4.3; Page 6, Section 4.4; Page 21, Section 13.4(b)",
+      "confidence": "Medium",
+      "notes": "Details regarding payment terms are redacted with [***]. Discounts may be applicable in certain termination scenarios."
+    },
+    {
+      "field_name": "Key Obligations",
+      "value": "Seller: Develop, supply, and support products for Tesla Products at Tesla's Nevada facility. Deliver Goods per Production Plan and Purchase Orders.  Maintain quality standards.  Comply with laws and Tesla policies. Tesla: Provide forecasts and production plans. Make timely decisions and approvals. Provide Tesla-Supplied Items as applicable.  Pay for Goods and services.",
+      "citation": "Page 1, Purpose; Page 1, Section 1.1; Page 4, Section 2.4; Page 5, Section 4.3; Page 12, Section 6.2; Page 12, Section 6.3",
+      "confidence": "High",
+      "notes": "Summarized from various sections outlining each party's responsibilities."
+    },
+    {
+      "field_name": "Confidentiality Terms",
+      "value": "Governed by a separate Non-Disclosure Agreement (NDA) dated January 1, 2017, which is incorporated by reference and remains in force throughout the Term.",
+      "citation": "Page 16, Section 8",
+      "confidence": "High",
+      "notes": null
+    },
+    {
+      "field_name": "Liability Limitations",
+      "value": "Tesla's liability to Seller is capped (specific amounts redacted). Seller's total liability to Tesla is capped (specific amounts redacted).  Exclusions for intentional torts, unlawful conduct, willful misconduct, gross negligence, and specific losses related to [***].  Neither party is liable for indirect, consequential, punitive damages, etc., except as otherwise specified.",
+      "citation": "Page 19, Section 12.1",
+      "confidence": "High",
+      "notes": "Many specific limitations and exclusions are redacted with [***]."
+    },
+    {
+      "field_name": "Dispute Resolution Method",
+      "value": "Informal negotiation, followed by binding arbitration conducted in accordance with the Commercial Arbitration Rules of JAMS in San Francisco, California.",
+      "citation": "Page 22, Section 15.2; Page 22, Section 15.3",
+      "confidence": "High",
+      "notes": "Parties must first explore amicable settlement. Arbitration award can be entered in any court of competent jurisdiction."
+    },
+    {
+      "field_name": "Amendment Provisions",
+      "value": "This Amended GTC supersedes the 2014 GTC.  Amendments must be in writing and signed by a Vice-President or higher for both parties.",
+      "citation": "Page 1, Introduction; Page 25, Section 16.7",
+      "confidence": "High",
+      "notes": "The document itself is an amendment and restatement of a prior agreement."
+    },
+    {
+      "field_name": "Notice Requirements",
+      "value": "Formal notices must be in writing and served in person or by registered/certified mail with proof of delivery. Addresses are provided. Electronic mail may be used for routine operational approvals and notices.",
+      "citation": "Page 25, Section 16.11",
+      "confidence": "High",
+      "notes": "Failure to give notice may not diminish obligation if the other party has knowledge of the claim and defense is not prejudiced."
+    },
+    {
+      "field_name": "Special Conditions or Clauses",
+      "value": "Incorporates by reference an NDA.  Details on Nevada Incentives are provided in Exhibit 2.  Specific clauses on intellectual property, factory colocation, and sustainability are included. Provisions for Tesla's ability to adjust order volumes.",
+      "citation": "Page 16, Section 8; Page 7, Section 4.8; Page 26, Section 16.16; Page 3, Section 1.5; Page 32, Exhibit 2",
+      "confidence": "High",
+      "notes": null
+    }
+  ]
+}
+```

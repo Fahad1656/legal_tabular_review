@@ -1,0 +1,146 @@
+{
+    "document_id": "SUPPLY AGREEMENT",
+    "extraction_timestamp": "2023-11-17T10:30:00Z",
+    "fields": [
+        {
+            "field_name": "Document Type",
+            "value": "SUPPLY AGREEMENT",
+            "citation": "Page 1",
+            "confidence": "High",
+            "notes": "The document explicitly states 'SUPPLY AGREEMENT' on the first page."
+        },
+        {
+            "field_name": "Parties Involved",
+            "value": "Tesla Motors, Inc., Panasonic Industrial Company, Division of Panasonic Corporation of North America, Panasonic Corporation, acting through Energy Company",
+            "citation": "Page 1",
+            "confidence": "High",
+            "notes": "All three entities are listed as parties to the agreement, with 'Panasonic Industrial Company, Division of Panasonic Corporation of North America' and 'Panasonic Corporation, acting through Energy Company' collectively referred to as 'Panasonic'."
+        },
+        {
+            "field_name": "Effective Date",
+            "value": "2011-10-05",
+            "citation": "Page 1",
+            "confidence": "High",
+            "notes": "The agreement states 'entered into as of this 5th day of October, 2011 (the “Effective Date”)'."
+        },
+        {
+            "field_name": "Termination Date / Duration",
+            "value": "December 31, 2015, with automatic one-year extensions unless terminated with 60 days' notice.",
+            "citation": "Page 2",
+            "confidence": "High",
+            "notes": "The initial term ends on December 31, 2015, with provisions for automatic annual extensions unless notice is given."
+        },
+        {
+            "field_name": "Governing Law / Jurisdiction",
+            "value": "State of New York, USA, with venue in the United States Federal District Court for the Southern District of New York or the Supreme Court of New York County.",
+            "citation": "Page 10",
+            "confidence": "High",
+            "notes": "The agreement specifies the laws of New York and the relevant federal and state courts for jurisdiction."
+        },
+        {
+            "field_name": "Payment Terms / Compensation",
+            "value": "Payment in [***] from the date of Panasonic's invoice for DAP Point deliveries. Currency to be negotiated. Tesla authorized to pay by check or EFT. Invoices submitted no earlier than item receipt at DAP Point.",
+            "citation": "Page 5, Page 14",
+            "confidence": "Medium",
+            "notes": "Payment terms are detailed, but specific currency and payment schedule are redacted ([***]). Attachment 3 provides detailed invoicing requirements."
+        },
+        {
+            "field_name": "Key Obligations",
+            "value": "Panasonic to supply Li-Ion battery cells ('Items') to Tesla. Tesla to manufacture Li-Ion battery packs ('Finished Products') using Items. Tesla to provide forecasts and place orders. Panasonic to meet delivery requirements. Tesla to inspect and accept Items. Parties to adhere to quality requirements and warranty provisions.",
+            "citation": "Page 1, Page 2, Page 3, Page 4, Page 6, Page 17",
+            "confidence": "High",
+            "notes": "Summarizes the core obligations of each party: supply, manufacturing, ordering, delivery, inspection, and quality assurance."
+        },
+        {
+            "field_name": "Confidentiality Terms",
+            "value": "Parties agree to keep terms and conditions confidential, unless legally required to disclose. Advance notice required for legally compelled disclosures. No press releases or public statements without prior written approval, except for disclosures to affiliates, accountants, attorneys, board members, and as required by law/securities regulations.",
+            "citation": "Page 11",
+            "confidence": "High",
+            "notes": "Standard confidentiality clauses are present, with exceptions for legal requirements and specific internal disclosures."
+        },
+        {
+            "field_name": "Liability Limitations",
+            "value": "Exclusion of special, indirect, incidental, exemplary, consequential, or punitive damages for all parties, except for specific obligations (Section 11, Section 12(d)). Monetary damages capped at the lesser of [***].",
+            "citation": "Page 8",
+            "confidence": "High",
+            "notes": "Significant limitations on liability are established, with specific carve-outs for indemnification and environmental claims. The monetary cap is redacted ([***])."
+        },
+        {
+            "field_name": "Dispute Resolution Method",
+            "value": "Governed by laws of the State of New York. Disputes to be brought in the United States Federal District Court for the Southern District of New York or the Supreme Court of New York County.",
+            "citation": "Page 10",
+            "confidence": "High",
+            "notes": "Jurisdiction is clearly defined for resolving disputes."
+        },
+        {
+            "field_name": "Amendment Provisions",
+            "value": "Amendments must be in writing and executed by duly authorized representatives.",
+            "citation": "Page 11",
+            "confidence": "High",
+            "notes": "Standard provision requiring written amendments."
+        },
+        {
+            "field_name": "Notice Requirements",
+            "value": "Notices must be in writing, effective when mailed by certified/registered mail or sent by express courier to specified addresses. Specific contact persons and departments are listed for notices.",
+            "citation": "Page 13",
+            "confidence": "High",
+            "notes": "Detailed requirements for sending formal notices are provided, including addresses and methods of delivery."
+        },
+        {
+            "field_name": "Intellectual Property Rights",
+            "value": "Not explicitly detailed, but Attachment 5 outlines rules for Tesla trademark usage by Panasonic. Goodwill from trademark use inures to Tesla. Supplier cannot use Tesla trademarks or marketing materials without express written permission.",
+            "citation": "Page 16",
+            "confidence": "Medium",
+            "notes": "While not a dedicated IP clause, Attachment 5 provides significant detail on the limited rights Panasonic has regarding Tesla's brand and trademarks."
+        },
+        {
+            "field_name": "Warranties and Representations",
+            "value": "Panasonic warrants Items will be free from defects in workmanship and material and comply with Specifications for [***] from delivery. Excludes defects related to overall system design, third-party supplied articles, Tesla's handling/storage, accident, acts of God, misuse, or failure to follow instructions.",
+            "citation": "Page 5, Page 6",
+            "confidence": "High",
+            "notes": "A specific warranty period ([***]) is defined, with clear exclusions for issues not caused by Panasonic's manufacturing or materials."
+        },
+        {
+            "field_name": "Indemnification",
+            "value": "Tesla indemnifies Panasonic Parties for claims related to Tesla battery packs, Modules, Tesla Application, and Finished Products (assembly, manufacture, sale, use, etc.), except where solely caused by Panasonic's warranty breach. Panasonic indemnifies Tesla Parties for claims arising from personal injury or property damage solely caused by Panasonic's warranty breach, subject to limitations.",
+            "citation": "Page 7, Page 8",
+            "confidence": "High",
+            "notes": "Cross-indemnification provisions are in place, with Tesla bearing broader responsibility for its manufactured products and Panasonic for defects in the supplied Items."
+        },
+        {
+            "field_name": "Force Majeure",
+            "value": "Excuses performance hindrances or delays due to events beyond reasonable control (e.g., natural disasters, war, riots, strikes, ship sinking). Requires prompt notification and commercially reasonable efforts to resume performance. Either party may terminate if event persists for 180 days.",
+            "citation": "Page 10",
+            "confidence": "High",
+            "notes": "Standard force majeure clause with specific examples and termination rights if the event is prolonged."
+        },
+        {
+            "field_name": "Insurance Requirements",
+            "value": "Tesla to maintain Commercial General Liability (min [***]/occurrence), Workers' Compensation, and Umbrella Excess Liability (min [***]/occurrence). Certificates required annually. Limits do not limit Tesla's indemnification liability.",
+            "citation": "Page 8",
+            "confidence": "High",
+            "notes": "Specific insurance types and minimum coverage amounts are listed for Tesla. Most monetary values are redacted ([***])."
+        },
+        {
+            "field_name": "Audit Rights",
+            "value": "Panasonic may enter Tesla's facility for quality control inspection with reasonable advance notice. Parties may enter NDAs. Tesla reserves right to shield confidential areas.",
+            "citation": "Page 6",
+            "confidence": "Medium",
+            "notes": "Panasonic has limited audit rights focused on quality control systems at Tesla's facility, with Tesla retaining control over confidential areas."
+        },
+        {
+            "field_name": "Termination for Convenience",
+            "value": "Not explicitly stated. Termination is primarily for default (Section 13(a)) or bankruptcy/insolvency events (Section 13(b)).",
+            "citation": "Page 9",
+            "confidence": "Low",
+            "notes": "The document details termination for cause (default, insolvency) but does not appear to include a general right to terminate without cause."
+        },
+        {
+            "field_name": "Any Special Conditions or Clauses",
+            "value": "The 2010 Incoterms (DAP Point) are referenced for delivery. The 1980 UN Convention on Contracts for the International Sale of Goods is excluded. A 'No Gratuity' clause is included. The order of precedence for conflicting documents is defined.",
+            "citation": "Page 1, Page 10, Page 11, Page 11",
+            "confidence": "High",
+            "notes": "Several specific clauses that are not standard in all supply agreements are present, including Incoterms, exclusion of UN Sales Convention, No Gratuity, and document precedence."
+        }
+    ]
+}
